@@ -1,6 +1,6 @@
 services:
   web:
-    image: eastsidesalsa:prod
+    image: salsalocos:prod
     build:
       context: .
       args:
@@ -8,7 +8,7 @@ services:
     restart: unless-stopped
 
   web-stage:
-    image: eastsidesalsa:stage
+    image: salsalocos:stage
     build:
       context: .
       args:

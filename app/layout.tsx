@@ -7,7 +7,7 @@ import "./globals.css";
 const { ROBOTS = "index, follow" } = process.env;
 
 export const metadata: Metadata = {
-  title: "EastSideSalsa",
+  title: "salsalocos",
   robots: robotsFromEnv(ROBOTS),
 };
 

@@ -8,7 +8,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# EastSideSalsa
+# salsalocos
 
 - Small, typed TypeScript. No `any`, no type assertions, no JSDoc. Comments only for a non-obvious why.
 - `utils/` is for pure shared functions. Hooks live next to their component. Do not create `lib/` for first-party code.

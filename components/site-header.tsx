@@ -8,7 +8,7 @@ export function SiteHeader() {
   return (
     <header className="bg-tertiary sticky top-0">
       <Link className={titleClass} href="/">
-        EastSideSalsa
+        salsalocos
       </Link>
       <SiteNav />
     </header>

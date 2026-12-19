@@ -1,4 +1,4 @@
-# EastSideSalsa
+# salsalocos
 
 ## Local
 
@@ -32,7 +32,7 @@ docker compose up -d --build
 
 Caddy listens on ports 80 and 443. The Next containers stay on the Docker network. `example.com` proxies to the prod image. `stage.example.com` asks for basic auth first, then proxies to the stage image, sends `X-Robots-Tag: noindex, nofollow`, and serves a robots.txt that disallows everything.
 
-Prod and stage are separate image tags (`eastsidesalsa:prod` and `eastsidesalsa:stage`). Build the one you want to replace:
+Prod and stage are separate image tags (`salsalocos:prod` and `salsalocos:stage`). Build the one you want to replace:
 
 ```bash
 docker compose build web

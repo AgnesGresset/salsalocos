@@ -1,0 +1,13 @@
+---
+description: Component reuse and extraction
+globs: "**/*.{tsx,ts}"
+alwaysApply: false
+---
+
+# Components
+
+- Prefer components and reuse them; avoid repetition as long as there is no
+  over-optimisation.
+- When the same pattern repeats, evaluate a reusable component, a shared
+  constant, or a util — whichever fits best.
+- Do not build abstractions for single uses.

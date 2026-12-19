@@ -1,0 +1,11 @@
+---
+description: Security audits and sensitive code review
+alwaysApply: true
+---
+
+# Security
+
+- Run dependency/security audits regularly (e.g. `npm audit`).
+- Sensitive code — forms, payment flows, admin authentication — is always
+  reviewed for security issues (input validation, injection,
+  authorization, secret handling) before being considered done.

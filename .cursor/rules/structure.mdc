@@ -1,0 +1,9 @@
+---
+description: Clean folder structure with topic subfolders
+alwaysApply: true
+---
+
+# Folder structure
+
+- Keep a clean structure with topic subfolders where possible.
+- Avoid giant lists of single files; group related files by topic.

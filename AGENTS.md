@@ -15,3 +15,6 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Nav and footer links stay in those components.
 - Tailwind colors are the `primary`, `secondary`, and `tertiary` tokens. Repeat a class string only once: extract a constant or a component.
 - Colocate Vitest tests. Prefer `it.each`. After writing tests, break one assertion, confirm it fails, then restore it.
+- Prefer components and reuse them (DRY, no over-optimisation); extract a component, constant, or util when patterns repeat.
+- Use topic subfolders where possible; avoid giant lists of single files.
+- Run security audits regularly; forms, payments, and auth code is always security-reviewed before done.

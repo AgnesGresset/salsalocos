@@ -7,7 +7,9 @@ alwaysApply: false
 # Tailwind
 
 - Colors come from the `@theme` tokens in `app/globals.css`: `primary`, `secondary`, `tertiary`.
-- When the same class string appears twice, export one constant or use one component.
+- When the same class string appears twice, extract a constant, util, or
+  component — whichever makes the most sense. Keep styles clean and
+  composable, without over-optimisation.
 - Do not add a wrapper that only renames a single element.
 
 ```tsx

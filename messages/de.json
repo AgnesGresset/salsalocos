@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "projects": "Projekte",
+    "about": "Über uns"
+  },
+  "footer": {
+    "contact": "Kontakt",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
+  },
+  "aria": {
+    "mainNav": "Hauptnavigation",
+    "footerNav": "Fußzeile",
+    "theme": "Design",
+    "language": "Sprache"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden"
+  }
+}

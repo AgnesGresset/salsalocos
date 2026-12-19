@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "about": "About"
+  },
+  "footer": {
+    "contact": "Contact",
+    "imprint": "Imprint",
+    "privacy": "Privacy"
+  },
+  "aria": {
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "theme": "Theme",
+    "language": "Language"
+  },
+  "notFound": {
+    "title": "Page not found"
+  }
+}

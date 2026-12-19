@@ -316,9 +316,11 @@ Three themes, extendable. All must meet a11y contrast rules
 
 - Every text on the website translatable, except names (brand, emails,
   addresses).
-- Language switch in the header (desktop) and in the burger menu (mobile).
-- Recommended library: **next-intl** (standard for Next.js App Router,
-  handles translations, formatting, and localized routing).
+- Language switch in the header (desktop) and in the burger menu (mobile,
+  added with the responsive header).
+- **next-intl** with locale prefix routing (`/en`, `/de`) and localized
+  pathnames: `/de/projekte`, `/de/ueber-uns`, `/de/kontakt`,
+  `/de/impressum`, `/de/datenschutz`.
 - Translations added by us; AG proofreads.
 
 ## 11. Technical Rules to Add (Cursor Rules)

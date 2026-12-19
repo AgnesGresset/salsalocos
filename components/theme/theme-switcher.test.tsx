@@ -1,17 +1,22 @@
-import { ThemeProvider } from "next-themes";
 import { fireEvent, render, screen } from "@testing-library/react";
+import { NextIntlClientProvider } from "next-intl";
+import { ThemeProvider } from "next-themes";
 import { beforeEach, expect, it } from "vitest";
-import { ThemeSwitcher } from "@/components/theme-switcher";
+import messages from "@/messages/en.json";
+import { ThemeSwitcher } from "@/components/theme/theme-switcher";
+import { locales } from "@/i18n/routing";
 
 function renderSwitcher() {
   return render(
-    <ThemeProvider
-      attribute="data-theme"
-      defaultTheme="tedoy"
-      enableSystem={false}
-    >
-      <ThemeSwitcher />
-    </ThemeProvider>,
+    <NextIntlClientProvider locale={locales.en.id} messages={messages}>
+      <ThemeProvider
+        attribute="data-theme"
+        defaultTheme="tedoy"
+        enableSystem={false}
+      >
+        <ThemeSwitcher />
+      </ThemeProvider>
+    </NextIntlClientProvider>,
   );
 }
 

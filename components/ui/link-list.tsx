@@ -1,7 +1,7 @@
-import { TextLink } from "@/components/text-link";
+import { TextLink, type TextLinkHref } from "@/components/ui/text-link";
 
 export type SiteLink = {
-  href: string;
+  href: TextLinkHref;
   label: string;
 };
 
@@ -15,7 +15,7 @@ export function LinkList({ items, label }: LinkListProps) {
     <nav aria-label={label}>
       <ul className="flex flex-wrap gap-6">
         {items.map((item) => (
-          <li key={item.href}>
+          <li key={item.label}>
             <TextLink href={item.href}>{item.label}</TextLink>
           </li>
         ))}

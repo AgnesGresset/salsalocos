@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 import { focusRingClass } from "@/components/styles";
@@ -21,9 +22,10 @@ export function ThemeSwitcher() {
     () => true,
     () => false,
   );
+  const tAria = useTranslations("aria");
 
   return (
-    <div className="flex gap-2" role="group" aria-label="Theme">
+    <div className="flex gap-2" role="group" aria-label={tAria("theme")}>
       {themes.map((t) => {
         const pressed = mounted && theme === t.id;
         return (

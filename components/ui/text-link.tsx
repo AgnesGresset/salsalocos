@@ -1,8 +1,11 @@
-import Link from "next/link";
+import type { ComponentProps } from "react";
 import { textLinkClass } from "@/components/styles";
+import { Link } from "@/i18n/navigation";
+
+export type TextLinkHref = ComponentProps<typeof Link>["href"];
 
 type TextLinkProps = {
-  href: string;
+  href: TextLinkHref;
   children: string;
 };
 

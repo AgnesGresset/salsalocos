@@ -13,5 +13,10 @@ export default defineConfig({
     setupFiles: ["./vitest.setup.tsx"],
     include: ["**/*.test.ts", "**/*.test.tsx"],
     exclude: ["node_modules", ".next"],
+    server: {
+      deps: {
+        inline: ["next-intl"],
+      },
+    },
   },
 });

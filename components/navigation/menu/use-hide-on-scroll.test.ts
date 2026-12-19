@@ -3,7 +3,7 @@ import { beforeEach, expect, it } from "vitest";
 import {
   scrollThreshold,
   useHideOnScroll,
-} from "@/components/use-hide-on-scroll";
+} from "@/components/navigation/menu/use-hide-on-scroll";
 
 const cases = [
   {

@@ -1,4 +1,5 @@
 import { LinkList, type SiteLink } from "@/components/link-list";
+import { ThemeSwitcher } from "@/components/theme-switcher";
 
 const links: readonly SiteLink[] = [
   { href: "/contact", label: "Contact" },
@@ -8,8 +9,9 @@ const links: readonly SiteLink[] = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-secondary flex items-center justify-between gap-6 border-t px-6 py-8">
+    <footer className="border-secondary flex flex-wrap items-center justify-between gap-6 border-t px-6 py-8">
       <LinkList items={links} label="Footer" />
+      <ThemeSwitcher />
       <div
         className="border-secondary text-primary grid size-16 place-items-center border text-xs"
         role="img"

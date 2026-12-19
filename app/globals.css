@@ -1,7 +1,29 @@
 @import "tailwindcss";
 
-@theme {
-  --color-primary: #000000;
-  --color-secondary: #c6a15b;
-  --color-tertiary: #f4f4f4;
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+}
+
+/* TeDoy (default): black, gold, near-white. */
+:root,
+[data-theme="tedoy"] {
+  --primary: #000000;
+  --secondary: #a5812e;
+  --tertiary: #f4f4f4;
+}
+
+/* Vengo: dark grey, pale blue, silver white. */
+[data-theme="vengo"] {
+  --primary: #374151;
+  --secondary: #9db8d2;
+  --tertiary: #f2f4f7;
+}
+
+/* CompayGato: dark grey green, terra cotta, light green tint. */
+[data-theme="compaygato"] {
+  --primary: #2b332e;
+  --secondary: #c26d4f;
+  --tertiary: #f1f6ee;
 }

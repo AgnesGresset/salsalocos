@@ -301,6 +301,10 @@ Three themes, extendable. All must meet a11y contrast rules
 - Themes affect general layout and all components; keep it modern and not
   too heavy — tokens only, no per-component theme hacks.
 - Extending: a new theme = a new set of tokens.
+- Themes also work **locally**: any element with `data-theme` overrides the
+  global theme for its subtree (CSS variable cascade) — e.g. per-project
+  sections on the projects page. Full theming of a section: `data-theme`
+  plus `bg-tertiary text-primary`.
 - Style guide: consistent spacing using the standard Tailwind spacing scale.
 
 ## 9. Animations
